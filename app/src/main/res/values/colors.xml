@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background & Surface -->
+    <color name="background_dark">#0D0D1A</color>
+    <color name="card_background">#151528</color>
+    <color name="card_stroke">#1F1F3D</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E8E8F0</color>
+    <color name="text_secondary">#8888A0</color>
+
+    <!-- Status -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#666680</color>
+
+    <!-- Accent -->
+    <color name="accent_blue">#6C63FF</color>
+    <color name="accent_purple">#9C27B0</color>
+
+    <!-- Switch colors -->
+    <color name="switch_thumb">#6C63FF</color>
+    <color name="switch_track">#2D2D44</color>
+
+    <!-- System bars -->
+    <color name="status_bar">#0D0D1A</color>
+    <color name="nav_bar">#0D0D1A</color>
+</resources>

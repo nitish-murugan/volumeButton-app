@@ -1,0 +1,224 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.callvolumeball"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Draw over other apps -->
+12    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+12-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:6:5-78
+12-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:6:22-75
+13
+14    <!-- Detect phone call state -->
+15    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+15-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:9:5-75
+15-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:9:22-72
+16
+17    <!-- Foreground service permissions -->
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:12:5-77
+18-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:12:22-74
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+19-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:13:5-88
+19-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:13:22-85
+20
+21    <!-- Required for BootReceiver to work -->
+22    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+22-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:16:5-81
+22-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:16:22-78
+23
+24    <!-- Keep service alive -->
+25    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+25-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:19:5-95
+25-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:19:22-92
+26    <uses-permission android:name="android.permission.WAKE_LOCK" />
+26-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:20:5-68
+26-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:20:22-65
+27    <!-- Foreground service type for overlay bubble (API 34+) -->
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+28-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:22:5-89
+28-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:22:22-86
+29
+30    <!-- Post notifications (Android 13+) -->
+31    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+31-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:25:5-77
+31-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:25:22-74
+32
+33    <!-- Vibrate on volume button press -->
+34    <uses-permission android:name="android.permission.VIBRATE" />
+34-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:28:5-66
+34-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:28:22-63
+35
+36    <permission
+36-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+37        android:name="com.callvolumeball.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.callvolumeball.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:31:5-79:19
+43        android:allowBackup="true"
+43-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:32:9-35
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.15.0] /home/nitish/.gradle/caches/8.11.1/transforms/04a50db01a75948e7d21abb901016fbb/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+45        android:debuggable="true"
+46        android:extractNativeLibs="false"
+47        android:icon="@mipmap/ic_launcher"
+47-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:33:9-43
+48        android:label="@string/app_name"
+48-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:34:9-41
+49        android:roundIcon="@mipmap/ic_launcher_round"
+49-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:35:9-54
+50        android:supportsRtl="true"
+50-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:36:9-35
+51        android:testOnly="true"
+52        android:theme="@style/Theme.CallVolumeBall" >
+52-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:37:9-52
+53        <activity
+53-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:40:9-48:20
+54            android:name="com.callvolumeball.MainActivity"
+54-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:41:13-41
+55            android:exported="true"
+55-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:42:13-36
+56            android:theme="@style/Theme.CallVolumeBall" >
+56-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:43:13-56
+57            <intent-filter>
+57-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:44:13-47:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:45:17-69
+58-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:45:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:46:17-77
+60-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:46:27-74
+61            </intent-filter>
+62        </activity>
+63
+64        <service
+64-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:50:9-55:58
+65            android:name="com.callvolumeball.CallMonitorService"
+65-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:51:13-47
+66            android:enabled="true"
+66-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:52:13-35
+67            android:exported="false"
+67-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:53:13-37
+68            android:foregroundServiceType="microphone"
+68-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:55:13-55
+69            android:stopWithTask="false" />
+69-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:54:13-41
+70        <service
+70-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:57:9-67:19
+71            android:name="com.callvolumeball.OverlayBubbleService"
+71-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:58:13-49
+72            android:enabled="true"
+72-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:59:13-35
+73            android:exported="false"
+73-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:60:13-37
+74            android:foregroundServiceType="specialUse"
+74-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:62:13-55
+75            android:stopWithTask="false" >
+75-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:61:13-41
+76
+77            <!-- Required by Android 14+ when using foregroundServiceType="specialUse" -->
+78            <property
+78-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:64:13-66:109
+79                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+79-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:65:17-76
+80                android:value="Shows a floating volume-control bubble during active phone and VoIP calls" />
+80-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:66:17-106
+81        </service>
+82
+83        <!-- Boot receiver to restart service after reboot -->
+84        <receiver
+84-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:70:9-77:20
+85            android:name="com.callvolumeball.BootReceiver"
+85-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:71:13-41
+86            android:enabled="true"
+86-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:72:13-35
+87            android:exported="false" >
+87-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:73:13-37
+88            <intent-filter>
+88-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:74:13-76:29
+89                <action android:name="android.intent.action.BOOT_COMPLETED" />
+89-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:75:17-79
+89-->/home/nitish/Projects/tempProjects/volumeButton/app/src/main/AndroidManifest.xml:75:25-76
+90            </intent-filter>
+91        </receiver>
+92
+93        <provider
+93-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+94            android:name="androidx.startup.InitializationProvider"
+94-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+95            android:authorities="com.callvolumeball.androidx-startup"
+95-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+96            android:exported="false" >
+96-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+97            <meta-data
+97-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+98-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+99                android:value="androidx.startup" />
+99-->[androidx.emoji2:emoji2:1.3.0] /home/nitish/.gradle/caches/8.11.1/transforms/24ca809d090882475229cd07b0858eb1/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/nitish/.gradle/caches/8.11.1/transforms/8d223b334f2b07a975652c42545227fb/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+101-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/nitish/.gradle/caches/8.11.1/transforms/8d223b334f2b07a975652c42545227fb/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+102                android:value="androidx.startup" />
+102-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/nitish/.gradle/caches/8.11.1/transforms/8d223b334f2b07a975652c42545227fb/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+103            <meta-data
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+105                android:value="androidx.startup" />
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+106        </provider>
+107
+108        <receiver
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+109            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+110            android:directBootAware="false"
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+111            android:enabled="true"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+112            android:exported="true"
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+113            android:permission="android.permission.DUMP" >
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+115                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+118                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+121                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+124                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/nitish/.gradle/caches/8.11.1/transforms/ed820f837534615f16c6780733318536/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+125            </intent-filter>
+126        </receiver>
+127    </application>
+128
+129</manifest>

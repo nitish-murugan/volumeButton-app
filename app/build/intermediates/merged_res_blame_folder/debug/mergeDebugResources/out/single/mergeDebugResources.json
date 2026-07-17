@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/layout_overlay_expanded.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/layout/overlay_expanded.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.callvolumeball.app-debug-34:/layout_overlay_bubble.xml.flat",
+        "source": "com.callvolumeball.app-main-36:/layout/overlay_bubble.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_volume_up.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_volume_up.xml"
+    },
+    {
+        "merged": "com.callvolumeball.app-debug-34:/layout_overlay_expanded.xml.flat",
+        "source": "com.callvolumeball.app-main-36:/layout/overlay_expanded.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_expanded_background.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/expanded_background.xml"
+    },
+    {
+        "merged": "com.callvolumeball.app-debug-34:/drawable_bubble_background.xml.flat",
+        "source": "com.callvolumeball.app-main-36:/drawable/bubble_background.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_control_button_close_bg.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/control_button_close_bg.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_notification.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/layout_overlay_bubble.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/layout/overlay_bubble.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_volume_down.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_volume_down.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_status_active.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_status_active.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_status_inactive.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_status_inactive.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_ic_close.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_control_button_bg.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/control_button_bg.xml"
+    },
+    {
+        "merged": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-debug-34:/drawable_bubble_background.xml.flat",
+        "source": "/home/nitish/.gradle/daemon/8.11.1/com.callvolumeball.app-main-36:/drawable/bubble_background.xml"
+    }
+]

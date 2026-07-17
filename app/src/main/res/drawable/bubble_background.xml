@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- Solid white fill -->
+    <solid android:color="#FFFFFF" />
+    <!-- Subtle light grey border so it's visible on white backgrounds -->
+    <stroke
+        android:width="1dp"
+        android:color="#CCCCCC" />
+</shape>

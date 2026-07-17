@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#6C63FF</color>
+    <color name="accent_purple">#9C27B0</color>
+    <color name="background_dark">#0D0D1A</color>
+    <color name="card_background">#151528</color>
+    <color name="card_stroke">#1F1F3D</color>
+    <color name="nav_bar">#0D0D1A</color>
+    <color name="status_active">#4CAF50</color>
+    <color name="status_bar">#0D0D1A</color>
+    <color name="status_inactive">#666680</color>
+    <color name="switch_thumb">#6C63FF</color>
+    <color name="switch_track">#2D2D44</color>
+    <color name="text_primary">#E8E8F0</color>
+    <color name="text_secondary">#8888A0</color>
+    <string name="app_name">Call Volume Ball</string>
+    <style name="Theme.CallVolumeBall" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryContainer">#3D3799</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/accent_purple</item>
+        <item name="colorSurface">@color/card_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/nav_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
